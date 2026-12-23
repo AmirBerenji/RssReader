@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+publications.db
+new_publications.csv
+.vscode/
